@@ -1,0 +1,22 @@
+{
+ "events": "videos/2026-11-29-la-carousel/events/la",
+ "now": "2026-11-29 10:00",
+ "tz": "America/Los_Angeles",
+ "intro": "tryna find things to do in [LA this week]?",
+ "picks": [
+  {
+   "match": "Two Step Tuesday",
+   "line": "Two Step Tuesday: a country night at Club Tee Gee, Tue 8 PM",
+   "when": "2026-12-01"
+  },
+  {
+   "match": "9PM SHARP",
+   "line": "9PM Sharp at The Silverlake Lounge, Wed 9 PM",
+   "when": "2026-12-02"
+  }
+ ],
+ "map": {
+  "nights": "2026-11-29..2026-12-04",
+  "line": "every event in [LA], in one place"
+ }
+}

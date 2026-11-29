@@ -1,0 +1,116 @@
+{
+ "clock": "10:00",
+ "when": "Fri 4",
+ "city": "New York",
+ "me": "assets/me-nio.png",
+ "second": "Map",
+ "cards": [
+  {
+   "id": "0d0db9f7-fe70-4116-b3fe-b74c37d67704",
+   "external": true,
+   "name": "Noizu at Public Hotel",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-29-nyc-carousel/events/nyc/covers/0d0db9f7-fe70-4116-b3fe-b74c37d67704.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-29-nyc-carousel/events/nyc/covers/0d0db9f7-fe70-4116-b3fe-b74c37d67704.jpg",
+   "labelFallback": true,
+   "record": [
+    "HOUSE",
+    "SUMMER 91 (LOOKING BACK)"
+   ],
+   "day": "FRI",
+   "clock": "10 PM",
+   "location": "ARTSPACE",
+   "price": "$40",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-29-nyc-carousel/events/nyc/stamps/0d0db9f7-fe70-4116-b3fe-b74c37d67704.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "id": "a4f92080-8c44-45a9-b7c1-6fd406479017",
+   "external": true,
+   "name": "GRAND THEFT ZOO VI - THE PARTY",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-29-nyc-carousel/events/nyc/covers/a4f92080-8c44-45a9-b7c1-6fd406479017.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-29-nyc-carousel/events/nyc/covers/a4f92080-8c44-45a9-b7c1-6fd406479017.jpg",
+   "labelFallback": true,
+   "record": [
+    "SLAYYYTER",
+    "HEY BOYYY"
+   ],
+   "day": "FRI",
+   "clock": "10 PM",
+   "location": "OBERON",
+   "price": "TBA",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-29-nyc-carousel/events/nyc/stamps/a4f92080-8c44-45a9-b7c1-6fd406479017.svg",
+    "w": 80.66,
+    "h": 80.66
+   }
+  },
+  {
+   "id": "7e292442-d88c-47d7-9112-94828d575774",
+   "external": true,
+   "name": "A CLUB CALLED AUNTIE",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-29-nyc-carousel/events/nyc/covers/7e292442-d88c-47d7-9112-94828d575774.png",
+   "poster": null,
+   "label": "/videos/2026-11-29-nyc-carousel/events/nyc/art/art-7e292442-d88c-47d7-9112-94828d575774.jpg",
+   "labelFallback": false,
+   "record": [
+    "OTHER",
+    "TABLES WILL TURN"
+   ],
+   "day": "FRI",
+   "clock": "11 PM",
+   "location": "BLIND BARBER",
+   "price": "FREE",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-29-nyc-carousel/events/nyc/stamps/7e292442-d88c-47d7-9112-94828d575774.svg",
+    "w": 80.66,
+    "h": 80.66
+   }
+  },
+  {
+   "doorway": true,
+   "count": 40,
+   "windowLabel": "FRI 4",
+   "from": "From Eventbrite, RA, Ticketmaster, DICE and Partiful",
+   "picks": [
+    {
+     "id": "7f59ac8f-20f7-4003-874d-dc0f9c734965",
+     "title": "SOB's presents: Salsa Groove: Dance Class & Happy Hour",
+     "time": "Fri 6 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-29-nyc-carousel/events/nyc/covers/7f59ac8f-20f7-4003-874d-dc0f9c734965.jpg"
+    },
+    {
+     "id": "fa2e3ca5-971c-4c03-834c-188516c208bc",
+     "title": "Discover Fitness Classes at the Taylor Center for Dance Education This Fall",
+     "time": "Fri 9:30 AM",
+     "poster": null,
+     "cover": "/videos/2026-11-29-nyc-carousel/events/nyc/covers/fa2e3ca5-971c-4c03-834c-188516c208bc.jpg"
+    },
+    {
+     "id": "2dc8ca62-b099-4862-9018-bddb6b09daff",
+     "title": "KlNKLESQUE: Toys Gone Bad - A Klnky Holiday Pole Variety Show & party!",
+     "time": "Fri 8 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-29-nyc-carousel/events/nyc/covers/2dc8ca62-b099-4862-9018-bddb6b09daff.jpg"
+    }
+   ]
+  }
+ ],
+ "at": 1,
+ "discOpen": false,
+ "joined": false
+}

@@ -1,0 +1,27 @@
+{
+ "events": "videos/2026-11-29-nyc-carousel/events/nyc",
+ "now": "2026-11-29 10:00",
+ "tz": "America/New_York",
+ "intro": "tryna find things to do in [NYC this week]?",
+ "picks": [
+  {
+   "match": "BOB BELLERUE",
+   "line": "Bob Bellerue, Invisible Scissors and friends at Cassette, Tue 7:30 PM, [about $18]",
+   "when": "2026-12-01"
+  },
+  {
+   "match": "Cafun\u00e9",
+   "line": "Cafun\u00e9 and friends' holiday show at The Sultan Room, Thu 7 PM, [about $32]",
+   "when": "2026-12-03"
+  },
+  {
+   "match": "Noizu",
+   "line": "Noizu at ArtSpace in the Public Hotel, Fri 10 PM, [$40]",
+   "when": "2026-12-04"
+  }
+ ],
+ "map": {
+  "nights": "2026-11-29..2026-12-04",
+  "line": "every event in [NYC], in one place"
+ }
+}

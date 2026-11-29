@@ -1,0 +1,116 @@
+{
+ "clock": "10:00",
+ "when": "Wed 2",
+ "city": "Los Angeles",
+ "me": "assets/me-nio.png",
+ "second": "Map",
+ "cards": [
+  {
+   "id": "35a763a5-afc3-4081-b7dd-0064ccc38d60",
+   "external": true,
+   "name": "Popular Kids Club Comedy Show",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-29-la-carousel/events/la/covers/35a763a5-afc3-4081-b7dd-0064ccc38d60.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-29-la-carousel/events/la/art/art-35a763a5-afc3-4081-b7dd-0064ccc38d60.jpg",
+   "labelFallback": false,
+   "record": [
+    "COMEDY",
+    "RUDE AND SEXY"
+   ],
+   "day": "WED",
+   "clock": "8 PM",
+   "location": "PERMANENT RECORDS ROADHOUSE",
+   "price": "$15.45",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-29-la-carousel/events/la/stamps/35a763a5-afc3-4081-b7dd-0064ccc38d60.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "id": "1645faf8-0564-4ce5-92e3-68af0736e002",
+   "external": true,
+   "name": "9PM SHARP hosted by D.Sharp",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-29-la-carousel/events/la/covers/1645faf8-0564-4ce5-92e3-68af0736e002.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-29-la-carousel/events/la/art/art-1645faf8-0564-4ce5-92e3-68af0736e002.jpg",
+   "labelFallback": false,
+   "record": [
+    "R-AND-B",
+    "ON UR TIME"
+   ],
+   "day": "WED",
+   "clock": "9 PM",
+   "location": "THE SILVERLAKE LOUNGE",
+   "price": "TBA",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-29-la-carousel/events/la/stamps/1645faf8-0564-4ce5-92e3-68af0736e002.svg",
+    "w": 80.66,
+    "h": 80.66
+   }
+  },
+  {
+   "id": "96b8c2e6-4ea0-40f5-ad10-762c399f0eb9",
+   "external": true,
+   "name": "AFTERS 12-02 ( WEDNESDAY )",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-29-la-carousel/events/la/covers/96b8c2e6-4ea0-40f5-ad10-762c399f0eb9.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-29-la-carousel/events/la/art/art-96b8c2e6-4ea0-40f5-ad10-762c399f0eb9.jpg",
+   "labelFallback": false,
+   "record": [
+    "HOUSE",
+    "DESIRE"
+   ],
+   "day": "WED",
+   "clock": "11 PM",
+   "location": "129 E 3RD ST",
+   "price": "TBA",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-29-la-carousel/events/la/stamps/96b8c2e6-4ea0-40f5-ad10-762c399f0eb9.svg",
+    "w": 80.66,
+    "h": 80.66
+   }
+  },
+  {
+   "doorway": true,
+   "count": 45,
+   "windowLabel": "WED 2",
+   "from": "From Eventbrite, Ticketmaster, Partiful, RA and DICE",
+   "picks": [
+    {
+     "id": "cabe7c1c-2086-4464-b44f-5201669768f5",
+     "title": "Foodies + New Friends Echo Park: Dinner with Strangers",
+     "time": "Wed 7 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-29-la-carousel/events/la/covers/cabe7c1c-2086-4464-b44f-5201669768f5.jpg"
+    },
+    {
+     "id": "f5e1fcc6-654c-43aa-bafa-c43d930dd00e",
+     "title": "sax on sunset",
+     "time": "Wed 7 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-29-la-carousel/events/la/covers/f5e1fcc6-654c-43aa-bafa-c43d930dd00e.jpg"
+    },
+    {
+     "id": "af991ee8-1cf5-49b9-9045-9aae5731aa9d",
+     "title": "NIGHTSHIFT AFTER HOURS",
+     "time": "Wed 11 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-29-la-carousel/events/la/covers/af991ee8-1cf5-49b9-9045-9aae5731aa9d.jpg"
+    }
+   ]
+  }
+ ],
+ "at": 1,
+ "discOpen": false,
+ "joined": false
+}
