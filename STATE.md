@@ -6,6 +6,43 @@ founder's words are the first note below). No thread on the stronger model works
 8 PM Chicago: the two episodes of the series (`series.md`) are made then. Waiting for the founder's yes: three New
 York "One night" shorts.
 
+## Monday Nov 30 plan (Sunday light run, Nov 29)
+
+**Numbers, Nov 23 to 29 (Metricool, PXI LABS).**
+- TikTok: the LA Thanksgiving photo carousel had 926 views from 703 reached, 2 shares, 9.5% of its views from search. That is about seven times the account's usual 100 to 160.
+- Every other TikTok had 100 to 183 views and 0 shares.
+- Instagram reels reached 27 to 151 people. Best by sends per reach: "things to do in LA tonight: all 43 on one map" (123 reached, 5 shares, 1 save).
+- Instagram feed carousels reached 3 to 7 people each. The same carousels on TikTok reached 100 to 900. Instagram is not showing feed carousels to non-followers.
+- Not read: YouTube traffic sources, and follows (Metricool gives none per reel). The keyword planner can't be reached from here, so "What people type" in growth.md is not refreshed.
+
+**Paid.** The only sign is the LA Thanksgiving TikTok (about seven times the usual reach, shares above zero). TikTok stays organic under the $150 cap, so no spend. Instagram has no sign.
+
+**Keep:**
+1. The TikTok photo carousel (search phrase in the cover, the app's cards, the map at the end).
+2. The Instagram "tonight: all on one map" reel.
+
+**Drop:**
+1. Instagram feed carousels (reach under 10). This needs the founder's call, because the carousel was their pick.
+2. Many single "tonight" posts a day in one city (Sat Nov 28: 29 live posts, most under 15 views).
+
+**The one test this week (hook).** The cover names a moment ("this Thanksgiving") against a plain "this weekend". Next: "the first weekend of December" (LA and NYC, Thu Dec 3) against last week's "this weekend" numbers.
+
+**Trends worth our own version.** The holidays: December markets, Christmas parties and holiday shows are already on the listings (Cafuné's holiday show at The Sultan Room on Thu, If You Love Me at Riot House on Sat Dec 5).
+
+**Monday's pieces:**
+1. **Series episode, LA, 30 to 45 s, all networks.** Nio at Two Step Tuesday (Club Tee Gee, Tue Dec 1, a real card).
+   - Hook: mid-spin, Nio on the floor, alone and confident, a line said.
+   - Turn: the app is his move by second 10, the card.
+   - Ending: the punchline picture, then 1.5 s of logo.
+2. **Series episode, NYC, 30 to 45 s, all networks.** Nio and the friends at a holiday show (Cafuné and friends, The Sultan Room, Thu Dec 3).
+   - Hook: Nio already in a Christmas sweater, the only one.
+   - Ending: the punchline.
+3. **TikTok photo carousel, LA and NYC, made Thursday, out Fri Dec 4.** Hook: "tryna find things to do in LA / NYC the first weekend of December?"
+   - About seven cards, then the map.
+   - Instagram gets it as a reel, unless the founder keeps the carousel.
+
+Monday 5:30 AM: the last daily still carousel (scheduler thread), drafts only if under four clean cards.
+
 ## Where things stand (Nov 24, 2026)
 
 - **Thursday light run (Nov 26):** numbers small so far (Instagram reels reach 88 to 129, TikTok 94 to 135 views, no shares or saves yet); every scheduled event re-checked and stands; 12 Friday/Saturday stories (`videos/2026-11-26-thu-run/stories/`) wait for the founder's yes.
@@ -270,6 +307,8 @@ York "One night" shorts.
 Older notes: `archive/2026-11-old-engine/bible/show-bible.md`.
 
 ## Test log (one line per test)
+
+- Nov 29, week read: photo carousels. TikTok reached 100 to 926; the holiday cover (LA Thanksgiving) did seven times the rest. Instagram feed carousels reached 3 to 7. The same post on Instagram as a feed carousel does not travel. Next test: a named moment in the cover ("first weekend of December").
 
 - Nov 25, six "One night" pieces cut from the two approved reels (15 to 20 s; the builder now draws the All events list, holds a card over two lines, and says the ask over the end card). Cut 1: five of six failed the fresh reviewer for the same reasons: three to five seconds of Nio before the listing, captions on the list's text, the map held five to six seconds. Cut 2 (listing on screen by second 2 or 3, the app's black under captions on the list, map two seconds at most): New York free rave and New York tonight passed; New York skate had passed cut 1. All three Los Angeles pieces (dinner with strangers, Night Tales tonight, free brunch) failed twice and are dropped. What the second failures share: a list or card held five to seven seconds reads as "a dark list of tiny text", the app's card crops the flyer so the event cannot be read, and a plate that does not match the listing (a sunset roof for an 11 AM brunch) reads as unrelated. Every reviewer, pass or fail, marks the five-second end card.
 - Nov 24, clean-app builder (the founder's three aesthetic notes): app screens whole, centred, black to the edge; a circle on the price in place of a zoom; the map under "all of these". LA, New York and Nio to camera rendered again; fresh reviewers: LA pass, Nio pass, New York fail (small chat in a black frame) then pass with the chat filling the frame. Found after the reviews: the circle did not render because the app layer was removed, not hidden, in the captions pass; fixed in `studio/weekend-reel.html`. `studio/weekend.py` now copies the builder into the piece on every run, so a fix there reaches every piece.
