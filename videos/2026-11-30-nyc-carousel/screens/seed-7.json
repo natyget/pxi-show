@@ -1,0 +1,91 @@
+{
+ "clock": "10:00",
+ "when": "Sun 6",
+ "city": "New York",
+ "me": "assets/me-nio.png",
+ "second": "Map",
+ "cards": [
+  {
+   "id": "93afa10a-ea9d-405d-938a-ca841da16cf5",
+   "external": true,
+   "name": "The Roof: Eran & Tom Enzy",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/93afa10a-ea9d-405d-938a-ca841da16cf5.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/93afa10a-ea9d-405d-938a-ca841da16cf5.jpg",
+   "labelFallback": true,
+   "record": [
+    "AFROBEATS",
+    "SORRY (FEAT. ERAN HERSH & DARMON) [FRANKY RIZARDO REMIX]"
+   ],
+   "day": "SUN",
+   "clock": "3 PM",
+   "location": "THE ROOF AT SUPERIOR INGREDIENTS",
+   "price": "$15",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-nyc-carousel/events/nyc/stamps/93afa10a-ea9d-405d-938a-ca841da16cf5.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "id": "75a84061-8223-4b70-8239-f4bb98553b4b",
+   "external": true,
+   "name": "BUCKAROO",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/75a84061-8223-4b70-8239-f4bb98553b4b.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/75a84061-8223-4b70-8239-f4bb98553b4b.jpg",
+   "labelFallback": true,
+   "record": [
+    "\"FOOTLOOSE\" ORIGINAL BROADWAY CAST",
+    "FOOTLOOSE / ON ANY SUNDAY (FROM \"FOOTLOOSE\")"
+   ],
+   "day": "SUN",
+   "clock": "5 PM",
+   "location": "DESERT 5 SPOT NY",
+   "price": "$13.39",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-nyc-carousel/events/nyc/stamps/75a84061-8223-4b70-8239-f4bb98553b4b.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "doorway": true,
+   "count": 40,
+   "windowLabel": "SUN 6",
+   "from": "From Eventbrite, Ticketmaster, RA, DICE, Luma and Partiful",
+   "picks": [
+    {
+     "id": "f96fad93-8602-4f91-8324-a27c12f7dac4",
+     "title": "2-for-1 in San Juan - Latin Sunday Party at Reggaeton Bar San Antonios",
+     "time": "Sun 5 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/f96fad93-8602-4f91-8324-a27c12f7dac4.png"
+    },
+    {
+     "id": "fc789603-8373-4314-b420-8e8750aa565e",
+     "title": "718 Sessions Holiday Party 2026",
+     "time": "Sun 6 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/fc789603-8373-4314-b420-8e8750aa565e.jpg"
+    },
+    {
+     "id": "b5b08e35-114d-4563-a6af-5fa113110f59",
+     "title": "NYC Bachelorette Party & Bachelor Party Bar Crawl-Bach Bar Crawl NYC",
+     "time": "Sun 2 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/b5b08e35-114d-4563-a6af-5fa113110f59.jpg"
+    }
+   ]
+  }
+ ],
+ "at": 0,
+ "discOpen": false,
+ "joined": false
+}

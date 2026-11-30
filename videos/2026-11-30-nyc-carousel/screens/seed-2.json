@@ -1,0 +1,191 @@
+{
+ "clock": "10:00",
+ "when": "Wed 2",
+ "city": "New York",
+ "me": "assets/me-nio.png",
+ "second": "Map",
+ "cards": [
+  {
+   "id": "36b09eaa-57c0-432b-86b4-b961960c2082",
+   "external": true,
+   "name": "Adrianne Lenker screening: Live at Revolution Hall",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/36b09eaa-57c0-432b-86b4-b961960c2082.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/36b09eaa-57c0-432b-86b4-b961960c2082.jpg",
+   "labelFallback": true,
+   "record": [
+    "ANYTHING",
+    "DEC 2"
+   ],
+   "day": "WED",
+   "clock": "1 PM",
+   "location": "LOW CINEMA – RIDGEWOOD",
+   "price": "$13.59",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-nyc-carousel/events/nyc/stamps/36b09eaa-57c0-432b-86b4-b961960c2082.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "id": "819e148a-0b97-49de-828e-f36fa13df199",
+   "external": true,
+   "name": "Adrianne Lenker screening: Live at Revolution Hall",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/819e148a-0b97-49de-828e-f36fa13df199.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/819e148a-0b97-49de-828e-f36fa13df199.jpg",
+   "labelFallback": true,
+   "record": [
+    "ANYTHING",
+    "DEC 2"
+   ],
+   "day": "WED",
+   "clock": "3:30 PM",
+   "location": "LOW CINEMA – RIDGEWOOD",
+   "price": "$13.59",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-nyc-carousel/events/nyc/stamps/819e148a-0b97-49de-828e-f36fa13df199.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "id": "c0e9d021-1e77-4576-b05f-781f94f2e018",
+   "external": true,
+   "name": "GIFT, Evolfo, Aubrey Haddard, DJ Arthur Moon",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/c0e9d021-1e77-4576-b05f-781f94f2e018.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/c0e9d021-1e77-4576-b05f-781f94f2e018.jpg",
+   "labelFallback": true,
+   "record": [
+    "GOING IN CIRCLES",
+    "DEC 2"
+   ],
+   "day": "WED",
+   "clock": "7 PM",
+   "location": "ALPHAVILLE",
+   "price": "TBA",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-nyc-carousel/events/nyc/stamps/c0e9d021-1e77-4576-b05f-781f94f2e018.svg",
+    "w": 80.66,
+    "h": 80.66
+   }
+  },
+  {
+   "id": "40bed873-f764-4d63-95ff-38dc1fa75a57",
+   "external": true,
+   "name": "Fight Music // Poor York // Anna Sun",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/40bed873-f764-4d63-95ff-38dc1fa75a57.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/40bed873-f764-4d63-95ff-38dc1fa75a57.jpg",
+   "labelFallback": true,
+   "record": [
+    "ANNA SUN - MR. MIDNIGHT",
+    "DEC 2"
+   ],
+   "day": "WED",
+   "clock": "7:30 PM",
+   "location": "GOLD SOUNDS",
+   "price": "$15",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-nyc-carousel/events/nyc/stamps/40bed873-f764-4d63-95ff-38dc1fa75a57.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "id": "42ddc642-9046-4e4a-88e0-2b0ef7b773fe",
+   "external": true,
+   "name": "Los Cumpleaños \"Pisa Suave\" 45 Vinyl Release Show",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/42ddc642-9046-4e4a-88e0-2b0ef7b773fe.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/42ddc642-9046-4e4a-88e0-2b0ef7b773fe.jpg",
+   "labelFallback": true,
+   "record": [
+    "LATIN",
+    "CUMPLEAÑOS FELIZ - VERSIÓN SALSA"
+   ],
+   "day": "WED",
+   "clock": "8 PM",
+   "location": "C'MON EVERYBODY",
+   "price": "$20.09",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-nyc-carousel/events/nyc/stamps/42ddc642-9046-4e4a-88e0-2b0ef7b773fe.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "id": "c8de184c-b2c8-4191-b45a-f7d0ddc28be2",
+   "external": true,
+   "name": "House Of Nuisance: Birthday Edition",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/c8de184c-b2c8-4191-b45a-f7d0ddc28be2.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-nyc-carousel/events/nyc/art/art-c8de184c-b2c8-4191-b45a-f7d0ddc28be2.jpg",
+   "labelFallback": false,
+   "record": [
+    "HOUSE",
+    "RUN DA RECORD"
+   ],
+   "day": "WED",
+   "clock": "9 PM",
+   "location": "KEYBAR",
+   "price": "FREE",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-nyc-carousel/events/nyc/stamps/c8de184c-b2c8-4191-b45a-f7d0ddc28be2.svg",
+    "w": 80.66,
+    "h": 80.66
+   }
+  },
+  {
+   "doorway": true,
+   "count": 37,
+   "windowLabel": "WED 2",
+   "from": "From Eventbrite, DICE, RA and Ticketmaster",
+   "picks": [
+    {
+     "id": "1aae0b85-458f-408e-befa-0a0294a417eb",
+     "title": "Discover Fitness Classes at the Taylor Center for Dance Education This Fall",
+     "time": "Wed 9:30 AM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/1aae0b85-458f-408e-befa-0a0294a417eb.jpg"
+    },
+    {
+     "id": "46398106-bdc0-480c-a410-dfc9f0de8f23",
+     "title": "Discover Fitness Classes at the Taylor Center for Dance Education This Fall",
+     "time": "Wed 9:30 AM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/46398106-bdc0-480c-a410-dfc9f0de8f23.jpg"
+    },
+    {
+     "id": "426379e7-140c-45b1-813e-b7510786de5f",
+     "title": "NYC: Unlimited Prosecco Cruise (Lady M)",
+     "time": "Wed 11 AM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-nyc-carousel/events/nyc/covers/426379e7-140c-45b1-813e-b7510786de5f.jpg"
+    }
+   ]
+  }
+ ],
+ "at": 3,
+ "discOpen": false,
+ "joined": false
+}

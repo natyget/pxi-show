@@ -1,0 +1,22 @@
+{
+ "events": "videos/2026-11-30-la-carousel/events/la",
+ "now": "2026-11-30 10:00",
+ "tz": "America/Los_Angeles",
+ "intro": "tryna find things to do in [LA this week]?",
+ "picks": [
+  {
+   "match": "Adrianne Lenker",
+   "line": "an Adrianne Lenker concert film at Brain Dead Studios, Wed 7 PM, [about $14]",
+   "when": "2026-12-02"
+  },
+  {
+   "match": "Art Night After",
+   "line": "Art Night After on the Florent\u00edn rooftop, Thu 9 PM, [free]",
+   "when": "2026-12-03"
+  }
+ ],
+ "map": {
+  "nights": "2026-11-30..2026-12-06",
+  "line": "every event in [LA], in one place"
+ }
+}

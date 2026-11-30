@@ -1,0 +1,116 @@
+{
+ "clock": "10:00",
+ "when": "Fri 4",
+ "city": "Los Angeles",
+ "me": "assets/me-nio.png",
+ "second": "Map",
+ "cards": [
+  {
+   "id": "2804d16f-fa32-4d74-a03b-6756541cb670",
+   "external": true,
+   "name": "Casa de Chulas",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-la-carousel/events/la/covers/2804d16f-fa32-4d74-a03b-6756541cb670.png",
+   "poster": null,
+   "label": "/videos/2026-11-30-la-carousel/events/la/art/art-2804d16f-fa32-4d74-a03b-6756541cb670.jpg",
+   "labelFallback": false,
+   "record": [
+    "LATIN",
+    "FUERA DEL PLANETA (REMIX)"
+   ],
+   "day": "FRI",
+   "clock": "7:45 PM",
+   "location": "MI CORAZÓN IN SILVER LAKE",
+   "price": "TBA",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-la-carousel/events/la/stamps/2804d16f-fa32-4d74-a03b-6756541cb670.svg",
+    "w": 80.66,
+    "h": 80.66
+   }
+  },
+  {
+   "id": "3d60584a-f3e3-4eec-b225-9174eea0d897",
+   "external": true,
+   "name": "SWEET TALK - R&B, SLOW JAMS, THROWBACKS",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-la-carousel/events/la/covers/3d60584a-f3e3-4eec-b225-9174eea0d897.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-la-carousel/events/la/art/art-3d60584a-f3e3-4eec-b225-9174eea0d897.jpg",
+   "labelFallback": false,
+   "record": [
+    "R-AND-B",
+    "ONE IN A MILLION"
+   ],
+   "day": "FRI",
+   "clock": "9 PM",
+   "location": "CHINATOWN",
+   "price": "$6.49",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-la-carousel/events/la/stamps/3d60584a-f3e3-4eec-b225-9174eea0d897.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "id": "258bd58b-b2a4-4a67-b8c6-76b69d8337ef",
+   "external": true,
+   "name": "Club Underground Dance Party",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-la-carousel/events/la/covers/258bd58b-b2a4-4a67-b8c6-76b69d8337ef.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-la-carousel/events/la/covers/258bd58b-b2a4-4a67-b8c6-76b69d8337ef.jpg",
+   "labelFallback": true,
+   "record": [
+    "FRANZ FERDINAND",
+    "TAKE ME OUT"
+   ],
+   "day": "FRI",
+   "clock": "9:30 PM",
+   "location": "GRAND STAR JAZZ CLUB",
+   "price": "$11.33",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-la-carousel/events/la/stamps/258bd58b-b2a4-4a67-b8c6-76b69d8337ef.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "doorway": true,
+   "count": 46,
+   "windowLabel": "FRI 4",
+   "from": "From Eventbrite, DICE, RA, Ticketmaster and Posh",
+   "picks": [
+    {
+     "id": "751bd34b-128c-40ee-bf87-df56ecd4dd76",
+     "title": "Kids' Pottery+Painting Party - Downtown LA",
+     "time": "Fri 1 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-la-carousel/events/la/covers/751bd34b-128c-40ee-bf87-df56ecd4dd76.jpg"
+    },
+    {
+     "id": "c6107053-51fd-45fe-bc3e-bc7d3ab36650",
+     "title": "Hollywood Palladium Pregame & After‑Show at Sunset Rooftop — 2 Minute Walk",
+     "time": "Fri 5 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-la-carousel/events/la/covers/c6107053-51fd-45fe-bc3e-bc7d3ab36650.jpg"
+    },
+    {
+     "id": "ca887d8d-a0fc-4ae0-aa78-501233e8ad58",
+     "title": "Sip Smoke And Paint - Dj Pony Boy",
+     "time": "Fri 5:30 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-la-carousel/events/la/covers/ca887d8d-a0fc-4ae0-aa78-501233e8ad58.jpg"
+    }
+   ]
+  }
+ ],
+ "at": 0,
+ "discOpen": false,
+ "joined": false
+}

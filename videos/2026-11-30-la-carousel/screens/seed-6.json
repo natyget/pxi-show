@@ -1,0 +1,91 @@
+{
+ "clock": "10:00",
+ "when": "Sat 5",
+ "city": "Los Angeles",
+ "me": "assets/me-nio.png",
+ "second": "Map",
+ "cards": [
+  {
+   "id": "6dd6d6a4-6b27-4040-b334-7ac224cd9c29",
+   "external": true,
+   "name": "If You Love Me — Christmas Party Edition [12.5]",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-la-carousel/events/la/covers/6dd6d6a4-6b27-4040-b334-7ac224cd9c29.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-la-carousel/events/la/art/art-6dd6d6a4-6b27-4040-b334-7ac224cd9c29.jpg",
+   "labelFallback": false,
+   "record": [
+    "R-AND-B",
+    "FOLDED"
+   ],
+   "day": "SAT",
+   "clock": "3 PM",
+   "location": "RIOT HOUSE AT ANDAZ WEST HOLLYWOOD",
+   "price": "TBA",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-la-carousel/events/la/stamps/6dd6d6a4-6b27-4040-b334-7ac224cd9c29.svg",
+    "w": 80.66,
+    "h": 80.66
+   }
+  },
+  {
+   "id": "2462ebf9-b6a4-4cd7-a266-ebb79f21c356",
+   "external": true,
+   "name": "Covers For Lovers: Greatest Hits Night (Saturday)",
+   "hideName": true,
+   "host": "",
+   "cover": "/videos/2026-11-30-la-carousel/events/la/covers/2462ebf9-b6a4-4cd7-a266-ebb79f21c356.jpg",
+   "poster": null,
+   "label": "/videos/2026-11-30-la-carousel/events/la/art/art-2462ebf9-b6a4-4cd7-a266-ebb79f21c356.jpg",
+   "labelFallback": false,
+   "record": [
+    "R-AND-B",
+    "BEST I EVER HAD"
+   ],
+   "day": "SAT",
+   "clock": "6 PM",
+   "location": "SLOW JAMZ GALLERY",
+   "price": "$46.19",
+   "match": null,
+   "stamp": {
+    "img": "/videos/2026-11-30-la-carousel/events/la/stamps/2462ebf9-b6a4-4cd7-a266-ebb79f21c356.svg",
+    "w": 98.10000000000001,
+    "h": 98.10000000000001
+   }
+  },
+  {
+   "doorway": true,
+   "count": 47,
+   "windowLabel": "SAT 5",
+   "from": "From Eventbrite, RA, Ticketmaster, DICE and Partiful",
+   "picks": [
+    {
+     "id": "d0734dee-5211-4f33-8c6e-289ab1753259",
+     "title": "Kids' Pottery+Painting Party - Downtown LA",
+     "time": "Sat 10 AM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-la-carousel/events/la/covers/d0734dee-5211-4f33-8c6e-289ab1753259.jpg"
+    },
+    {
+     "id": "c5b7864f-124c-439d-94b5-872ee5587915",
+     "title": "Black Queens Brunch Karaoke",
+     "time": "Sat 12 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-la-carousel/events/la/covers/c5b7864f-124c-439d-94b5-872ee5587915.jpg"
+    },
+    {
+     "id": "18c50c0a-3318-4492-8e59-32450b43d988",
+     "title": "Karaoke Brunch",
+     "time": "Sat 7 PM",
+     "poster": null,
+     "cover": "/videos/2026-11-30-la-carousel/events/la/covers/18c50c0a-3318-4492-8e59-32450b43d988.jpg"
+    }
+   ]
+  }
+ ],
+ "at": 1,
+ "discOpen": false,
+ "joined": false
+}
